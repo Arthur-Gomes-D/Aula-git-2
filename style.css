@@ -3,3 +3,17 @@
     padding: 0;
     box-sizing: border-box;
 }
+body {
+    background-color: rgba(128, 255, 0, 0.348);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 1vw 2vw 1vw 2vw;
+}
+h1 {
+    color: rgb(98, 197, 0);
+}
+h2 {
+    color: rgb(107, 214, 0);
+}
+li {
+    margin-left: 4vw;
+}
