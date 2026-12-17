@@ -5,10 +5,14 @@
 }
 body {
     background-color: rgba(128, 255, 0, 0.348);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     margin: 1vw 2vw 1vw 2vw;
     padding: 8%;
     display: grid;
+    grid-auto-flow: row;
+    align-content: space-evenly;
+    justify-content: space-between;
+    justify-items: center;
 }
 h1 {
     color: rgb(98, 197, 0);
