@@ -33,3 +33,11 @@ a {
         color:rgb(217, 245, 251);
     }
 }
+
+#projetosAdicionados{
+
+    background-color: rgb(98, 169, 169);
+    margin: 50px;
+    border-radius: 50px;
+    padding: 34px;
+}
